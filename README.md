@@ -45,7 +45,7 @@ Requirements
 
 Installation
 -------------
-* `git clone https://github.com/indrajithi/mgc-django.git`
+* `git clone https://github.com/thesxript/music-classifier-ai.git`
 * `pip install -r requirements.txt` 
 * `python manage.py migrate`
 * `python manage.py runserver`
